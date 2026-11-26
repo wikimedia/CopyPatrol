@@ -110,5 +110,6 @@
 	"edit-summary": "Resumo da edição",
 	"revdel": "revdel",
 	"undo": "desfazer",
-	"delete": "excluir"
+	"delete": "excluir",
+	"version": "Versão $1"
 }
