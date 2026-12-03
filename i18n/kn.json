@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Ashay vb",
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
@@ -37,16 +38,26 @@
 	"fa-wikipedia": "ಪರ್ಷಿಯನ್ ವಿಕಿಪೀಡಿಯ",
 	"ru-wikipedia": "ರಷ್ಯನ್ ವಿಕಿಪೀಡಿಯ",
 	"tr-wikipedia": "ಟರ್ಕಿಶ್ ವಿಕಿಪೀಡಿಯ",
+	"simple-wikipedia": "ಸರಳ ಆಂಗ್ಲ ವಿಕಿಪೀಡಿಯ",
 	"form-drafts": "ಕರಡುಗಳು ಮಾತ್ರ",
 	"wikiprojects": "ವಿಕಿಪ್ರಾಜೆಕ್ಟ್‌ಗಳು",
 	"submit": "ಸಲ್ಲಿಸಿ",
 	"page": "ಪುಟ",
 	"diff": "ವ್ಯತ್ಯಾಸ",
 	"editor": "ಸಂಪಾದಕ",
+	"review": "ವಿಮರ್ಶೆ",
+	"review-false": "ಯಾವುದೇ ಕ್ರಮದ ಅಗತ್ಯವಿಲ್ಲ",
 	"history": "ಇತಿಹಾಸ",
 	"talk": "ಚರ್ಚೆ",
 	"contribs": "ಕಾಣಿಕೆಗಳು",
+	"record-editcount": "ಸಂಪಾದನೆಗಳ ಸಂಖ್ಯೆ:",
 	"compare": "ಹೋಲಿಸು",
 	"article": "ಲೇಖನ",
-	"source": "ಮೂಲ"
+	"source": "ಮೂಲ",
+	"close": "ಮುಚ್ಚಿ",
+	"tags": "ಟ್ಯಾಗ್‌ಗಳು",
+	"edit-summary": "ಸಂಪಾದನೆಯ ಸಾರಾಂಶ",
+	"undo": "ರದ್ದುಗೊಳಿಸಿ",
+	"delete": "ಅಳಿಸು",
+	"version": "ಆವೃತ್ತಿ $1"
 }
