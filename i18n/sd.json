@@ -9,8 +9,8 @@
 		]
 	},
 	"name": "ڪاپي پيٽرول",
-	"documentation": "دستاويزسازي",
-	"feedback": "اوهان جي راءِ",
+	"documentation": "دستاويز",
+	"feedback": "موٽ",
 	"leaderboard": "اڳواڻن جو بورڊ",
 	"zh-wikipedia": "چيني وڪيپيڊيا",
 	"ja-wikipedia": "جاپاني وڪيپيڊيا",
@@ -108,5 +108,6 @@
 	"edit-summary": "سنوار جو تتُ",
 	"revdel": "ریوڊل",
 	"undo": "واپس ڪريو",
-	"delete": "ڊاهيو"
+	"delete": "ڊاهيو",
+	"version": "ورين $1"
 }
