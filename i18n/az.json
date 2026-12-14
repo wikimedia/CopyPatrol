@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Hüseynzadə",
 			"NMW03",
 			"Nemoralis",
 			"Neriman2003",
@@ -14,14 +15,14 @@
 	"leaderboard": "Liderlərin sıralanması",
 	"zh-wikipedia": "Çincə Vikipediya",
 	"ja-wikipedia": "Yaponca Vikipediya",
-	"th-wikipedia": "Taylandca Vikipediya",
+	"th-wikipedia": "Tayca Vikipediya",
 	"en-wikipedia": "İngiliscə Vikipediya",
 	"ko-wikipedia": "Koreyaca Vikipediya",
 	"ca-wikipedia": "Katalanca Vikipediya",
 	"hr-wikipedia": "Xorvatca Vikipediya",
 	"cs-wikipedia": "Çexcə Vikipediya",
-	"da-wikipedia": "Datca Vikipediya",
-	"nl-wikipedia": "Hollandca Vikipediya",
+	"da-wikipedia": "Danca Vikipediya",
+	"nl-wikipedia": "Niderlandca Vikipediya",
 	"fi-wikipedia": "Fincə Vikipediya",
 	"fr-wikipedia": "Fransızca Vikipediya",
 	"de-wikipedia": "Almanca Vikipediya",
@@ -107,5 +108,6 @@
 	"edit-summary": "Qısa redaktə məzmunu",
 	"revdel": "sil",
 	"undo": "geri qaytar",
-	"delete": "sil"
+	"delete": "sil",
+	"version": "Versiya $1"
 }
